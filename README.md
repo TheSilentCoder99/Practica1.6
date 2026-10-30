@@ -1,7 +1,7 @@
 # Práctica: HTTPS con Let's Encrypt y Certbot
 
 **Módulo:** Implantación de Aplicaciones Web (IAW) · Curso 2026/2027
-**Autor:** Alan
+**Autor:** Alan Sepúlveda
 **Dominio utilizado:** `otrapracticadaw.ddns.net`
 
 ## 1. Descripción
