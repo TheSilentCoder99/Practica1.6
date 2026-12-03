@@ -4,5 +4,5 @@
 
 set -e
 ./install_lamp.sh
-./setup_letsencrypt_certificate.sh
 ./deploy_wordpress.sh
+./setup_letsencrypt_certificate.sh
